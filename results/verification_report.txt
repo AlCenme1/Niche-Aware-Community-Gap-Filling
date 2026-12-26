@@ -1,0 +1,25 @@
+======================================================================
+  NICHE-AWARE COMMUNITY GAP-FILLING — NUMERICAL VERIFICATION REPORT
+======================================================================
+[Sec 2] Stoichiometric matrix N: shape=(11, 18), rank(N)=11
+[Sec 3] Minimal blocking sets B = [['c_1', 'c_2'], ['c_1', 'c_3']]
+[Sec 3] Minimal gap-fills     G = [['c_1'], ['c_2', 'c_3']]
+[Sec 3] Duality G=Tr(B): True, B=Tr(G): True
+[Sec 3] 64-subset census (totals): blocked=24, unstable_mut=8, unstable_braess=12, dep_stable=12, autarkic_stable=8
+----------------------------------------------------------------------
+[Sec 4] Vertex q1 for B1=['c_1', 'c_2']: lam=[10.0, -0.0], pi_A1=10.0, w==phi+: True
+[Sec 4] Vertex q2 for B2=['c_1', 'c_3']: lam=[10.0, -0.0], pi_A1=10.0, pi_Ae=10.0, w==phi+: True
+----------------------------------------------------------------------
+[Sec 5] Autarky {c_1}: autarkic=False, pool sp1={'G_e1': -0.0, 'D_e1': -0.0, 'A_e1': -0.0}, sp2={'G_e2': -0.0, 'D_e2': 10.0, 'A_e2': -0.0}
+[Sec 5] Autarky {c_2,c_3}: autarkic=False, pool sp1={'G_e1': -0.0, 'D_e1': -0.0, 'A_e1': 10.0}, sp2={'G_e2': -0.0, 'D_e2': -0.0, 'A_e2': -0.0}
+[Sec 5] Autarky individual {c_1,c_4,c_5}: autarkic=True
+----------------------------------------------------------------------
+[Sec 6] Commensal G={c_1} (y=0):     V1*=0.250, W=1.000, W_min=1.000
+[Sec 6] Commensal G={c_1,c_6'} (y=.5): V1*=0.250, W=1.000, W_min=0.000
+[Sec 6] Commensal G={c_1,c_6}  (y=1): V1*=0.500, W=0.000, W_min=0.000
+----------------------------------------------------------------------
+[Sec 7] Syntrophic DHA window: (7.52, 224.07) mM; niche cap=100.0 mM; opt=4.208 kJ/mol @ 41.04 mM
+[Sec 7] Nominal MDF=12.666 kJ/mol, weights=[0.0, 0.5, 0.5]
+[Sec 7] Static box kink at s=0.215 (post-kink=[0.3333, 0.3333, 0.3333]), zero at s=0.2608 (adapt zero at s=0.3406)
+======================================================================
+ALL THEOREMS VERIFIED AND ALL 5 HIGH-INFORMATION FIGURES SAVED.
