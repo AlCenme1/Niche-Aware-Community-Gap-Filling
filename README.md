@@ -5,6 +5,7 @@ Official code, genome-scale metabolic reconstructions, numerical verifications, 
 > **Niche-Aware Community Gap-Filling: Duality, Price Certificates, Strategic Consistency and Thermodynamic Robustness**  
 > Alex A. Centeno-Mejía  
 > Doctorado en Modelamiento Matemático Aplicado, Universidad Católica del Maule, Talca, Chile
+> Laboratorio de Genómica y Ecología Microbiana Aplicada, Universidad Católica del Maule, Talca, Chile
 
 ---
 
